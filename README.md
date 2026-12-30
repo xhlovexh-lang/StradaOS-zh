@@ -1,5 +1,7 @@
 # StradaOS 中文版
 
+[下载 APK](https://github.com/xhlovexh-lang/StradaOS-zh/releases/download/v2.60.0-zh/StradaOS-2.60.0-zh.apk) · [预发布说明与校验文件](https://github.com/xhlovexh-lang/StradaOS-zh/releases/tag/v2.60.0-zh)
+
 基于 [StradaOS](https://github.com/lordnordic-debug/StradaOS) 2.60.0（5bdabce）的非官方车机桌面，沿用上游许可。此源码包包含 Android 主应用及构建文件。
 
 首次启动默认简体中文。可在设置中搜索“语言”或找到语言选项，切换到其他语言或跟随系统。应用使用独立包名 com.stradaos.launcher.zh，与官方版分开保存设置。官方安装包无法直接升级此版本。
