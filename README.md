@@ -1,6 +1,6 @@
 # StradaOS 中文版
 
-[下载 APK](https://github.com/xhlovexh-lang/StradaOS-zh/releases/download/v2.60.0-zh/StradaOS-2.60.0-zh.apk) · [预发布说明与校验文件](https://github.com/xhlovexh-lang/StradaOS-zh/releases/tag/v2.60.0-zh)
+[下载 APK](https://github.com/xhlovexh-lang/StradaOS-zh/raw/refs/tags/v2.60.0-zh/downloads/StradaOS-2.60.0-zh.apk) · [预发布说明与校验文件](https://github.com/xhlovexh-lang/StradaOS-zh/releases/tag/v2.60.0-zh)
 
 基于 [StradaOS](https://github.com/lordnordic-debug/StradaOS) 2.60.0（5bdabce）的非官方车机桌面，沿用上游许可。此源码包包含 Android 主应用及构建文件。
 
